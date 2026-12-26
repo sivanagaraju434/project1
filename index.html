@@ -1,0 +1,433 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lucky - Personal Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- HOME SECTION -->
+<div id="header">
+    <div class="container">
+
+        <nav>
+            <img src="logo.png" class="logo" alt="Lucky Logo">
+
+            <ul id="sidemenu">
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+
+                <i class="fa-solid fa-xmark"
+                onclick="closemenu()"></i>
+            </ul>
+
+            <i class="fa-solid fa-bars"
+            onclick="openmenu()"></i>
+        </nav>
+
+        <div class="header-text">
+            <p>UI/UX Designer</p>
+            <h1>Hi, I am <span>Lucky</span><br>from India</h1>
+        </div>
+
+    </div>
+</div>
+
+
+<!-- ABOUT SECTION -->
+<div id="about">
+    <div class="container">
+
+        <div class="row">
+
+            <div class="about-col-1">
+                <img src="user.png.jpeg" alt="My Photo">
+            </div>
+
+            <div class="about-col-2">
+
+                <h1 class="sub-title">About Me</h1>
+
+                <p>
+                    Hi, I'm Lucky. I am a Computer Science Engineering
+                    student. I am interested in web development,
+                    programming and learning new technologies.
+                    My goal is to become a successful IT professional.
+                </p>
+
+                <div class="tab-titles">
+
+                    <p class="tab-links active-link"
+                    onclick="opentab('Skills', this)">Skills</p>
+
+                    <p class="tab-links"
+                    onclick="opentab('Experience', this)">Experience</p>
+
+                    <p class="tab-links"
+                    onclick="opentab('Education', this)">Education</p>
+
+                </div>
+
+                <!-- SKILLS -->
+                <div class="tab-contents active-tab" id="Skills">
+                    <ul>
+                        <li>
+                            <span>Web Development</span><br>
+                            HTML, CSS, JavaScript
+                        </li>
+
+                        <li>
+                            <span>Programming</span><br>
+                            Basic Programming Skills
+                        </li>
+
+                        <li>
+                            <span>UI/UX</span><br>
+                            Website Design
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- EXPERIENCE -->
+                <div class="tab-contents" id="Experience">
+                    <ul>
+                        <li>
+                            <span>2026</span><br>
+                            Fresher – No professional work experience yet.
+                        </li>
+
+                        <li>
+                            <span>Web Development</span><br>
+                            Learning HTML, CSS and JavaScript.
+                        </li>
+
+                        <li>
+                            <span>Projects</span><br>
+                            Personal Portfolio Website
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- EDUCATION -->
+                <div class="tab-contents" id="Education">
+                    <ul>
+                        <li>
+                            <span>B.Tech – CSE</span><br>
+                            Tirumala Engineering College
+                        </li>
+
+                        <li>
+                            <span>Diploma</span><br>
+                            Completed Diploma
+                        </li>
+
+                        <li>
+                            <span>SSC</span><br>
+                            Completed School Education
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- SERVICES SECTION -->
+<div id="services">
+    <div class="container">
+
+        <h1 class="sub-title">My Services</h1>
+
+        <div class="services-list">
+
+            <div>
+                <i class="fa-solid fa-pen-ruler"></i>
+                <h2>Web Design</h2>
+                <p>
+                    I create attractive and user-friendly website
+                    designs using modern layouts.
+                </p>
+                <a href="#contact">Learn more</a>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-code"></i>
+                <h2>Web Development</h2>
+                <p>
+                    I build responsive websites using HTML,
+                    CSS and JavaScript.
+                </p>
+                <a href="#contact">Learn more</a>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-layer-group"></i>
+                <h2>UI/UX Design</h2>
+                <p>
+                    I focus on creating simple, attractive
+                    and easy-to-use interfaces.
+                </p>
+                <a href="#contact">Learn more</a>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<!-- PORTFOLIO SECTION -->
+<div id="portfolio">
+    <div class="container">
+
+        <h1 class="sub-title">My Work</h1>
+
+        <div class="work-list">
+
+            <!-- PROJECT 1 -->
+            <div class="work">
+                <img src="project1.png" alt="Travel Planner">
+
+                <div class="layer">
+                    <h3>Travel Planner Website</h3>
+
+                    <p>
+                        A travel website to explore destinations,
+                        plan trips and book travel packages easily.
+                    </p>
+
+                    <a href="https://github.com/sivanagaraju434"
+                    target="_blank" rel="noopener noreferrer">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- PROJECT 2 -->
+            <div class="work">
+                <img src="project2.png" alt="Hostel Management">
+
+                <div class="layer">
+                    <h3>Hostel Management System</h3>
+
+                    <p>
+                        A web application to manage student registration,
+                        room allocation and hostel fees.
+                    </p>
+
+                    <a href="https://github.com/sivanagaraju434"
+                    target="_blank" rel="noopener noreferrer">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- PROJECT 3 -->
+            <div class="work">
+                <img src="project3.png" alt="Personal Portfolio">
+
+                <div class="layer">
+                    <h3>Personal Portfolio Website</h3>
+
+                    <p>
+                        A personal website to showcase my skills,
+                        education and web development projects.
+                    </p>
+
+                    <a href="https://github.com/sivanagaraju434"
+                    target="_blank" rel="noopener noreferrer">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<!-- CONTACT SECTION -->
+<div id="contact">
+    <div class="container">
+
+        <div class="row">
+
+            <div class="contact-left">
+
+                <h1 class="sub-title">Contact Me</h1>
+
+                <p>
+                    <i class="fa-solid fa-paper-plane"></i>
+                    yourmail@gmail.com
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-phone"></i>
+                    +91 XXXXXXXXXX
+                </p>
+
+                <div class="social-icons">
+
+                    <a href="https://linkedin.com/in/siva-naga-raju-yadav-493a663a3"
+                    target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+
+                    <a href="https://github.com/sivanagaraju434"
+                    target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+
+                </div>
+
+                <a href="resume.pdf" download class="btn btn2">
+                    Download CV
+                </a>
+
+            </div>
+
+            <div class="contact-right">
+
+                <!-- GOOGLE SHEETS CONTACT FORM -->
+                <form name="submit-to-google-sheet">
+
+                    <input type="text"
+                    name="name"
+                    placeholder="Your Name"
+                    required>
+
+                    <input type="email"
+                    name="email"
+                    placeholder="Your Email"
+                    required>
+
+                    <input type="tel"
+                    name="phone"
+                    placeholder="Your Phone Number">
+
+                    <textarea
+                    name="message"
+                    rows="6"
+                    placeholder="Your Message"
+                    required></textarea>
+
+                    <button type="submit" class="btn btn2" id="submitBtn">
+                        Submit
+                    </button>
+
+                    <span id="msg"></span>
+
+                </form>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<!-- COPYRIGHT -->
+<div class="copyright">
+    <p>
+        Copyright © 2026 Lucky. All Rights Reserved.
+        Made with <i class="fa-solid fa-heart"></i> by Lucky
+    </p>
+</div>
+
+
+<!-- JAVASCRIPT: ABOUT TABS -->
+<script>
+
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+
+    function opentab(tabname, element) {
+
+        for (let tablink of tablinks) {
+            tablink.classList.remove("active-link");
+        }
+
+        for (let tabcontent of tabcontents) {
+            tabcontent.classList.remove("active-tab");
+        }
+
+        element.classList.add("active-link");
+
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+
+</script>
+
+
+<!-- JAVASCRIPT: MOBILE MENU -->
+<script>
+
+    var sidemenu = document.getElementById("sidemenu");
+
+    function openmenu() {
+        sidemenu.style.right = "0";
+    }
+
+    function closemenu() {
+        sidemenu.style.right = "-200px";
+    }
+
+</script>
+
+
+
+<script>
+const scriptURL = 'https://script.google.com/macros/s/AKfycbw2H-70_Oj35Zp0TqgzP05x6Z4KlupB2cJ_K7YCHozQZTTkGTKzKo9QCV0Yq3gQamSDcA/exec';
+
+const form = document.forms['submit-to-google-sheet'];
+const msg = document.getElementById('msg');
+const submitBtn = document.getElementById('submitBtn');
+
+form.addEventListener('submit', function(e) {
+
+    e.preventDefault();
+
+    submitBtn.disabled = true;
+    submitBtn.innerText = 'Sending...';
+
+    const formData = new URLSearchParams(
+        new FormData(form)
+    );
+
+    fetch(scriptURL, {
+        method: 'POST',
+        body: formData,
+        mode: 'no-cors'
+    })
+    .then(() => {
+        msg.innerText = 'Message submitted!';
+        form.reset();
+    })
+    .catch(error => {
+        console.error(error);
+        msg.innerText = 'Error sending message!';
+    })
+    .finally(() => {
+        submitBtn.disabled = false;
+        submitBtn.innerText = 'Submit';
+    });
+
+});
+</script>
+
+</body>
+</html>
